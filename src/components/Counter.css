@@ -1,0 +1,29 @@
+.counter-container{
+ border: 1px solid rgb(112, 167, 230);
+ padding: 1.5rem;
+ 
+ display: flex;
+ flex-direction: column;
+ gap: 15px;
+ border-radius: 10px;
+justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 3px black;
+}
+#click  {
+    color: white;
+    background-color: rgba(49, 195, 253, 0.938);
+    width: 5rem;
+    height: 30px;
+    border: hidden;
+    border-radius: 2px;
+    box-shadow: 0 2px 3px black ;
+    
+
+   
+
+}
+#click:hover{
+    background-color: rgb(8, 8, 223);
+}
+
